@@ -1,1 +1,1 @@
-Welcome to the shoppingapp-concept wiki!
+Dieses Wiki beinhaltet das Konzept einer Shopping App.
