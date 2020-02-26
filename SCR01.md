@@ -26,17 +26,16 @@ Keine besondere Behandlung nötig
 
 #### Anmerkungen zu GUI Elementen
 
- 
+Element | Anmerkung
+------------- | -------------
+„+”-Button | Tap wechselt zu SCR02 Delete-Button
+Delete-Button | Dient dem Löschen der Liste
 
-<span>p<span>0.32</span>p<span>0.60</span></span> Element & Anmerkung
-„+”-Button & Tap wechselt zu SCR02 Delete-Button & Dient dem Löschen
-der Liste
 
 #### Textdesign
 
- 
-
-<span>p<span>0.32</span>p<span>0.56</span></span> Schlüssel & de
-title.shoppinglist & Einkaufsliste heading.emptylist & Ist Deine
-Einkaufsliste noch leer? body.emptylist & über das +-Symbol oben rechts
-kannst Du Produkte hinzufügen
+Schlüssel | de 
+------------- | -------------  
+title.shoppinglist | Einkaufsliste
+heading.emptylist | Ist Deine Einkaufsliste noch leer?
+body.emptylist | über das +-Symbol oben rechts kannst Du Produkte hinzufügen
