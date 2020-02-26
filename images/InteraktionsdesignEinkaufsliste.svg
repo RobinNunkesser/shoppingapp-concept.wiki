@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="398px" preserveAspectRatio="none" style="width:493px;height:398px;" version="1.1" viewBox="0 0 493 398" width="493px" zoomAndPan="magnify"><defs><filter height="300%" id="fjymf8xu8jt0l" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#F8F8F8" filter="url(#fjymf8xu8jt0l)" height="50" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="167" x="89.2139" y="89"/><line style="stroke: #383838; stroke-width: 1.5;" x1="89.2139" x2="256.2139" y1="111" y2="111"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="147" x="99.2139" y="103.2402">SCR01 Leere Einkaufsliste</text><rect fill="#F8F8F8" filter="url(#fjymf8xu8jt0l)" height="50" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="169" x="25.2139" y="213"/><line style="stroke: #383838; stroke-width: 1.5;" x1="25.2139" x2="194.2139" y1="235" y2="235"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="149" x="35.2139" y="227.2402">SCR02 Produkt hinzufügen</text><rect fill="#F8F8F8" filter="url(#fjymf8xu8jt0l)" height="50" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="132" x="228.714" y="337"/><line style="stroke: #383838; stroke-width: 1.5;" x1="228.714" x2="360.714" y1="359" y2="359"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="112" x="238.714" y="351.2402">SCR03 Einkaufsliste</text><ellipse cx="172.714" cy="18" fill="#000000" filter="url(#fjymf8xu8jt0l)" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><!--link *start to SCR01--><path d="M172.714,28.013 C172.714,40.698 172.714,64.409 172.714,83.57 " fill="none" id="*start-SCR01" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="172.714,88.84,176.714,79.84,172.714,83.84,168.714,79.84,172.714,88.84" style="stroke: #383838; stroke-width: 1.0;"/><!--link SCR01 to SCR02--><path d="M89.1967,133.827 C71.6755,141.761 55.3146,153.022 44.7139,169 C35.0579,183.554 44.8133,197.815 59.4469,209.488 " fill="none" id="SCR01-SCR02" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="63.6916,212.71,58.941,204.0826,59.7089,209.6871,54.1044,210.455,63.6916,212.71" style="stroke: #383838; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="83" x="45.7139" y="179.2402">tap[Add Button]</text><!--link SCR02 to SCR01--><path d="M122.135,212.947 C132.396,193.076 146.99,164.814 157.867,143.752 " fill="none" id="SCR02-SCR01" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="160.267,139.103,152.5834,145.2644,157.9728,143.5456,159.6916,148.935,160.267,139.103" style="stroke: #383838; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="205" x="144.714" y="179.2402">tap[Done Button und Einkaufliste leer]</text><!--link SCR03 to SCR02--><path d="M285.781,336.7599 C279.369,322.3192 269.429,304.6027 255.714,293 C239.382,279.184 219.192,268.749 199.091,260.925 " fill="none" id="SCR03-SCR02" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="194.26,259.093,201.2566,266.0247,198.935,260.8661,204.0936,258.5446,194.26,259.093" style="stroke: #383838; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="83" x="269.714" y="303.2402">tap[Add Button]</text><!--link SCR02 to SCR03--><path d="M35.9646,263.154 C13.101,274.561 -2.7398,289.5276 11.7139,307 C38.0617,338.8506 148.355,352.0831 223.214,357.4617 " fill="none" id="SCR02-SCR03" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="228.541,357.8356,219.8431,353.2154,223.5533,357.4856,219.2831,361.1958,228.541,357.8356" style="stroke: #383838; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="234" x="12.7139" y="303.2402">tap[Done Button und Einkaufliste nicht leer]</text><!--link SCR03 to SCR01--><path d="M336.426,336.8003 C346.57,328.7172 356.105,318.7249 361.714,307 C388.189,251.659 396.144,217.606 358.714,169 C346.146,152.68 303.005,139.612 261.433,130.422 " fill="none" id="SCR03-SCR01" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="256.373,129.321,264.3154,135.1449,261.2584,130.3852,266.0182,127.3283,256.373,129.321" style="stroke: #383838; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="97" x="384.714" y="241.2402">tap[Delete Button]</text><!--
+@startuml
+skinparam monochrome true
+skinparam defaultFontSize 12
+skinparam componentStyle uml2
+skinparam defaultFontName Helvetica
+
+state "SCR01 Leere Einkaufsliste" as SCR01
+state "SCR02 Produkt hinzufügen" as SCR02
+state "SCR03 Einkaufsliste" as SCR03
+
+[*] - -> SCR01
+
+SCR01 - -> SCR02 : tap[Add Button]
+SCR03 - -> SCR02 : tap[Add Button]
+SCR02 - -> SCR01 : tap[Done Button und Einkaufliste leer]
+SCR02 - -> SCR03 : tap[Done Button und Einkaufliste nicht leer]
+SCR03 - -> SCR01 : tap[Delete Button]
+@enduml
+
+PlantUML version 1.2019.05(Sat Apr 20 18:45:36 CEST 2019)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_131-b11
+Operating System: Mac OS X
+OS Version: 10.14.4
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>
