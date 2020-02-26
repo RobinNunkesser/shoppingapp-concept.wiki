@@ -1,6 +1,6 @@
 ### SCR01 Leere Einkaufsliste
 
-![image](./images/SCR01Shopping.pdf)
+![image](./images/SCR01Shopping.svg)
 
 #### Erreichbar von
 

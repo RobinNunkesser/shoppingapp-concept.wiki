@@ -1,6 +1,6 @@
 ### SCR02 Produkt hinzufügen
 
-![image](./images/SCR02Shopping.pdf)
+![image](./images/SCR02Shopping.svg)
 
 #### Erreichbar von
 

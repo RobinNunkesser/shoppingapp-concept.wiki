@@ -1,6 +1,6 @@
 ### SCR03 Einkaufsliste
 
-![image](./images/SCR03Shopping.pdf)
+![image](./images/SCR03Shopping.svg)
 
 #### Erreichbar von
 
